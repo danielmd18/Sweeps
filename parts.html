@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bag, Belt and Filter Finder | Hastings Sweeper Shop</title>
+  <meta name="description" content="Find the right vacuum bags, belts and filters for your Kirby, Miele, Shark, Dyson, Hoover and more. Reserve and pick up in Hastings, MI.">
+  <meta name="apple-itunes-app" content="app-id=0000000000">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="index.html">Hastings <span>Sweeper</span> Shop</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="parts.html" aria-current="page">Parts</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="app.html">Get the App</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="wrap">
+        <h1>Bag, belt and filter finder</h1>
+        <p>Pick your vacuum and we'll show what fits. Reserve it online and pick it up at the shop.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="wrap split" style="align-items:start">
+        <form id="finder">
+          <label>Brand
+            <select name="brand" required>
+              <option value="">Choose a brand</option>
+              <option>Bissell</option>
+              <option>Dyson</option>
+              <option>Eureka</option>
+              <option>Hoover</option>
+              <option>Kirby</option>
+              <option>Miele</option>
+              <option>Oreck</option>
+              <option>Shark</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Model number
+            <input name="model" placeholder="For example: Complete C3" autocomplete="off" required>
+          </label>
+          <label>What do you need?
+            <select name="part">
+              <option>Bags</option>
+              <option>Belts</option>
+              <option>Filters</option>
+              <option>Brushes</option>
+              <option>Hoses</option>
+            </select>
+          </label>
+          <button class="btn" type="submit">Find parts</button>
+        </form>
+
+        <div id="result" role="status" aria-live="polite">
+          <div class="card">
+            <h2 style="font-size:1.3rem">Your results</h2>
+            <p>Choose your vacuum to see matching parts here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <h2>Can't find yours?</h2>
+        <p>Bring the old part in, or send us a photo, and we'll match it.</p>
+        <a class="btn" href="contact.html#quote">Send a photo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <strong>Hastings Sweeper Shop</strong><br>
+          142 E State St<br>Hastings, MI<br>
+          <span data-open-status></span>
+        </div>
+        <div>
+          <a href="services.html">Services</a><br>
+          <a href="parts.html">Parts</a><br>
+          <a href="about.html">About</a><br>
+          <a href="app.html">Get the App</a><br>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <small>Prototype website. Hours, phone number and photos are placeholders.</small>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+  <script>
+    // Prototype only: results are made up and nothing is reserved.
+    document.getElementById("finder").addEventListener("submit", function (event) {
+      event.preventDefault();
+      var data = new FormData(event.target);
+      var out = document.getElementById("result");
+      var card = document.createElement("div");
+      card.className = "card";
+
+      var h = document.createElement("h2");
+      h.style.fontSize = "1.3rem";
+      h.textContent = data.get("part") + " for " + data.get("brand") + " " + data.get("model");
+
+      var p = document.createElement("p");
+      p.textContent = "Sample result: matching parts, prices and stock would appear here.";
+
+      var b = document.createElement("button");
+      b.className = "btn";
+      b.type = "button";
+      b.textContent = "Reserve for pickup";
+      var note = document.createElement("p");
+      note.style.marginTop = "0.75rem";
+      b.addEventListener("click", function () { note.textContent = "Demo only: nothing was reserved."; });
+
+      card.append(h, p, b, note);
+      out.replaceChildren(card);
+    });
+  </script>
+</body>
+</html>

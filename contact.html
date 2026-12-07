@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Hastings Sweeper Shop</title>
+  <meta name="description" content="Hours, address and contact details for the Hastings Sweeper Shop at 142 E State St, Hastings, MI.">
+  <meta name="apple-itunes-app" content="app-id=0000000000">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="index.html">Hastings <span>Sweeper</span> Shop</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="parts.html">Parts</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="app.html">Get the App</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="wrap">
+        <h1>Contact &amp; hours</h1>
+        <p>Stop in, call, or send us a message.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="wrap split" style="align-items:start">
+        <div>
+          <h2>Visit us</h2>
+          <p>
+            <strong>Hastings Sweeper Shop</strong><br>
+            142 E State St<br>
+            Hastings, MI
+          </p>
+          <p>Phone: <a href="tel:+12695550100">(269) 555-0100</a> <em>(placeholder)</em><br>
+             <a href="hastings-sweeper-shop.vcf" download>Add the shop to your contacts</a></p>
+          <p><span class="badge" data-open-status role="status"></span></p>
+
+          <h3>Hours <em style="font-weight:400">(placeholder)</em></h3>
+          <table>
+            <tbody>
+              <tr><th scope="row">Monday to Friday</th><td>9:00 AM – 5:30 PM</td></tr>
+              <tr><th scope="row">Saturday</th><td>9:00 AM – 2:00 PM</td></tr>
+              <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+          <p style="margin-top:1rem"><a href="https://maps.apple.com/?q=142%20E%20State%20St%2C%20Hastings%2C%20MI">Get directions in Apple Maps →</a></p>
+        </div>
+
+        <div class="photo" role="img" aria-label="Placeholder for a map of the shop location">Map (placeholder)</div>
+      </div>
+    </section>
+
+    <section class="alt" id="quote">
+      <div class="wrap">
+        <h2>Get a quote</h2>
+        <p>Tell us what's wrong and add a photo if you can. We'll reply with an estimate.</p>
+        <form id="contact-form">
+          <label>Name
+            <input name="name" autocomplete="name" required>
+          </label>
+          <label>Email or phone
+            <input name="contact" autocomplete="email" required>
+          </label>
+          <label>What do you need?
+            <select name="service">
+              <option>Repair</option>
+              <option>Tune-up</option>
+              <option>Buy a vacuum</option>
+              <option>Bags and parts</option>
+              <option>Commercial</option>
+            </select>
+          </label>
+          <label>Make and model (optional)
+            <input name="model" placeholder="For example: Miele Complete C3">
+          </label>
+          <label>Message
+            <textarea name="message" rows="4"></textarea>
+          </label>
+          <label>Photo of the problem (optional)
+            <input name="photo" type="file" accept="image/*">
+          </label>
+          <button class="btn" type="submit">Send message</button>
+          <p id="form-note" role="status"></p>
+        </form>
+        <p>Prefer the app? <a href="app.html">Book and track repairs on your iPhone →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <strong>Hastings Sweeper Shop</strong><br>
+          142 E State St<br>Hastings, MI<br>
+          <span data-open-status></span>
+        </div>
+        <div>
+          <a href="services.html">Services</a><br>
+          <a href="parts.html">Parts</a><br>
+          <a href="about.html">About</a><br>
+          <a href="app.html">Get the App</a><br>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <small>Prototype website. Hours, phone number and photos are placeholders.</small>
+    </div>
+  </footer>
+
+  <script>
+    // Prototype only: the form doesn't send anything.
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("form-note").textContent = "Demo only: nothing was sent.";
+    });
+  </script>
+  <script src="site.js"></script>
+</body>
+</html>
